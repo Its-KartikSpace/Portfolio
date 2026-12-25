@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kartik Patel | Portfolio</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+    body { background: #0f172a; color: #e2e8f0; line-height: 1.6; }
+    header { background: linear-gradient(135deg, #1e293b, #0f172a); padding: 60px 20px; text-align: center; border-bottom: 1px solid #334155; }
+    header h1 { font-size: 2.5rem; color: #38bdf8; margin-bottom: 8px; }
+    header p { font-size: 1.1rem; color: #cbd5e1; max-width: 650px; margin: 0 auto 20px; }
+    .btn { display: inline-block; padding: 10px 20px; margin: 6px; background: #38bdf8; color: #0f172a; text-decoration: none; font-weight: 600; border-radius: 6px; }
+    .btn-outline { background: transparent; color: #38bdf8; border: 1px solid #38bdf8; }
+    .container { max-width: 960px; margin: 40px auto; padding: 0 20px; }
+    section { margin-bottom: 45px; }
+    h2 { font-size: 1.6rem; color: #38bdf8; margin-bottom: 18px; border-left: 4px solid #38bdf8; padding-left: 12px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+    .card { background: #1e293b; padding: 20px; border-radius: 10px; border: 1px solid #334155; }
+    .card h3 { color: #f8fafc; margin-bottom: 8px; }
+    .card p { font-size: 0.95rem; color: #cbd5e1; }
+    .tags { margin-top: 12px; }
+    .tag { display: inline-block; background: #0f172a; color: #38bdf8; padding: 4px 10px; font-size: 0.8rem; border-radius: 4px; margin: 3px 4px 0 0; border: 1px solid #334155; }
+    footer { text-align: center; padding: 24px; border-top: 1px solid #334155; color: #94a3b8; font-size: 0.9rem; }
+    a { color: #38bdf8; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Kartik Patel</h1>
+    <p>B.Tech CSE (3rd Year) Student at CDGI, Indore | Tech Enthusiast &amp; Content Creator</p>
+    <a class="btn" href="#projects">View Projects</a>
+    <a class="btn btn-outline" href="mailto:kartik0079patel@gmail.com">Contact Me</a>
+  </header>
+
+  <div class="container">
+
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="card">
+        <p>
+          I am a 3rd-year Computer Science and Engineering student at Chameli Devi Group of Institutions (CDGI), Indore (RGPV). 
+          I enjoy building practical web and software projects, participating in hackathons, preparing for GATE CSE 2028, 
+          and creating documentary-style history content on my YouTube channel <strong>Beyond the History</strong>.
+        </p>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <div class="card">
+        <div class="tags">
+          <span class="tag">C</span>
+          <span class="tag">C++</span>
+          <span class="tag">Python</span>
+          <span class="tag">PHP</span>
+          <span class="tag">MySQL</span>
+          <span class="tag">HTML &amp; CSS</span>
+          <span class="tag">Git &amp; GitHub</span>
+          <span class="tag">XAMPP / phpMyAdmin</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Bolke — Wage &amp; Ledger System</h3>
+          <p>Minor project (Group G-25): A customizable multi-industry wage and ledger management system featuring voice biometrics as its primary authentication method.</p>
+          <div class="tags">
+            <span class="tag">Voice Biometrics</span>
+            <span class="tag">Multi-Industry</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Student Management System</h3>
+          <p>PHP &amp; MySQL web application with student registration, login authentication, profile dashboard, and admin controls hosted locally on XAMPP.</p>
+          <div class="tags">
+            <span class="tag">PHP</span>
+            <span class="tag">MySQL</span>
+            <span class="tag">HTML/CSS</span>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Beyond the History (YouTube)</h3>
+          <p>Documentary-style history channel focused on engaging storytelling, visuals, and deep dives tailored for an Indian audience.</p>
+          <div class="tags">
+            <span class="tag"><a href="https://www.youtube.com/@beyondthehistory469" target="_blank">Visit Channel</a></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <div class="card">
+        <p><strong>Location:</strong> Indore, Madhya Pradesh, India</p>
+        <p><strong>Email:</strong> <a href="mailto:kartik0079patel@gmail.com">kartik0079patel@gmail.com</a></p>
+        <p><strong>YouTube:</strong> <a href="https://www.youtube.com/@beyondthehistory469" target="_blank">@beyondthehistory469</a></p>
+      </div>
+    </section>
+
+  </div>
+
+  <footer>
+    &copy; 2026 Kartik Patel | Built for IWT Portfolio Submission
+  </footer>
+
+</body>
+</html>
